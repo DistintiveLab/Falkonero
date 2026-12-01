@@ -1,0 +1,37 @@
+site_name: Falkonero — Zotero Saver para Falkon
+site_description: Plugin QML para o navegador Falkon que salva páginas no Zotero desktop
+site_url: https://distintivelab.github.io/Falkonero/
+repo_url: https://github.com/DistintiveLab/Falkonero
+repo_name: DistintiveLab/Falkonero
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: pt
+  palette:
+    primary: red
+    accent: red
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+  icon:
+    repo: fontawesome/brands/github
+
+nav:
+  - Início: index.md
+  - Instalação: instalacao.md
+  - Uso: uso.md
+  - Como funciona: como-funciona.md
+  - Diagnóstico: diagnostico.md
+  - Desenvolvimento: desenvolvimento.md
+
+markdown_extensions:
+  - admonition
+  - codehilite:
+      guess_lang: false
+  - toc:
+      permalink: true
+  - sane_lists
+
+copyright: "DistintiveLab — código sob licença GPL"
