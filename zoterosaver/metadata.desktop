@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Zotero Saver
+Comment=Salva a página atual no Zotero desktop com um clique
+Type=Service
+X-Falkon-Type=Extension/Qml
+X-Falkon-Author=Rodrigo
+X-Falkon-Email=
+X-Falkon-Version=0.2.1
+X-Falkon-Settings=false
+Icon=icon.svg
