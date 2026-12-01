@@ -2,6 +2,11 @@
 
 **Repositório:** https://github.com/DistintiveLab/Falkonero
 
+## Documentação
+
+📖 **https://distintivelab.github.io/Falkonero/** — instalação, uso, arquitetura,
+diagnóstico e guia de desenvolvimento.
+
 Este é um plugin para o navegador Falkon KDE para Zotero, baseado em https://github.com/zotero/zotero-connectors
 
 Um botão na barra de ferramentas do Falkon salva a página atual diretamente no
