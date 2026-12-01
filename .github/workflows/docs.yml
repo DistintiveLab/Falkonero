@@ -24,9 +24,10 @@ jobs:
         with:
           python-version: '3.x'
           cache: pip
+          cache-dependency-path: requirements-docs.txt
 
       - name: Instalar MkDocs Material
-        run: pip install mkdocs-material
+        run: pip install -r requirements-docs.txt
 
       - name: Build do site
         run: mkdocs build --strict
